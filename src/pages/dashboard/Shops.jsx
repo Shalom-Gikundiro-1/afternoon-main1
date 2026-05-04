@@ -1,0 +1,3 @@
+export default function Shops() {
+  return <div><h2 className="text-[1.4rem] text-[#333] mb-5 font-semibold">Shops</h2><p className="text-[#666]">Manage your shops here.</p></div>;
+}
